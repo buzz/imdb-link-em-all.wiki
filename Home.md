@@ -1,1 +1,1 @@
-Welcome to the imdb-link-em-all wiki!
+Welcome to the :clapper: *IMDb: Link 'em all!* wiki!
